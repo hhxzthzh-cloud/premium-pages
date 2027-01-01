@@ -22,12 +22,22 @@ new TradingView.widget({
   "theme": "dark",
   "style": "1",
   "locale": "en",
+  "toolbar_bg": "#131722",
+  "enable_publishing": false,
   "allow_symbol_change": true,
   "withdateranges": true,
+  "range": "5D",
   "details": true,
   "hotlist": true,
-  "calendar": false,
+  "calendar": true,
+  "news": ["headlines"],
   "hide_side_toolbar": false,
+  "hide_top_toolbar": false,
+  "hide_legend": false,
+  "save_image": true,
+  "show_popup_button": true,
+  "popup_width": "1000",
+  "popup_height": "650",
   "watchlist": [
     "OANDA:XAUUSD",
     "OANDA:XAGUSD",
@@ -40,7 +50,11 @@ new TradingView.widget({
     "BITSTAMP:BTCUSD",
     "BITSTAMP:ETHUSD"
   ],
-  "studies": []
+  "studies": [
+    "Volume@tv-basicstudies",
+    "RSI@tv-basicstudies",
+    "MACD@tv-basicstudies"
+  ]
 });
 </script>
 </body>
